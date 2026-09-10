@@ -24,3 +24,24 @@
 main{
   flex: 1;
 }
+*{
+  margin: 0;
+  padding: 0;
+}
+.cabecalho{
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ body{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  text-align: center;
+  body {
+  background-color: lightblue;
+}
+  } 
+  
